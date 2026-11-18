@@ -1,0 +1,8 @@
+{
+  "original_scores_reproduced": true,
+  "features_recomputed_from_source": true,
+  "source_and_models_unchanged": true,
+  "queries": 64,
+  "models": 5,
+  "outbound_attempts": 0
+}

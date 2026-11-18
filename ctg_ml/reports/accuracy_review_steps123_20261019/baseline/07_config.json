@@ -1,0 +1,40 @@
+{
+  "zip_path": "~/Downloads/ctu-chb-intrapartum-cardiotocography-database-1.0.0.zip",
+  "annotations_path": "../ExpertAnnCTU-UHB-CTG_20150203.csv",
+  "artifact_dir": "artifacts/step2_plurality",
+  "run_dir": "runs/step2_plurality_seed42",
+  "seed": 42,
+  "label_policy": "plurality",
+  "repeat_policy": "first",
+  "min_valid_experts": 5,
+  "min_fhr_valid_fraction": 0.5,
+  "min_uc_valid_fraction": 0.5,
+  "validation_fraction": 0.2,
+  "test_fraction": 0.2,
+  "cnn": {
+    "epochs": 60,
+    "patience": 12,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "weight_decay": 0.001,
+    "dropout": 0.2
+  },
+  "patchtst": {
+    "epochs": 60,
+    "patience": 12,
+    "batch_size": 16,
+    "learning_rate": 0.0003,
+    "weight_decay": 0.01,
+    "dropout": 0.2
+  },
+  "xgboost": {
+    "n_estimators": 600,
+    "max_depth": 3,
+    "learning_rate": 0.03,
+    "min_child_weight": 3,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 5.0,
+    "early_stopping_rounds": 40
+  }
+}

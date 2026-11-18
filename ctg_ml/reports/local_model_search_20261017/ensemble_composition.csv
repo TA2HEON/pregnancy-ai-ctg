@@ -1,0 +1,131 @@
+﻿experiment,fold,candidate,family,feature,weight,threshold
+특징 기반 모델 탐색,1,c020,logistic,all34,0.34615384615384615,0.575
+특징 기반 모델 탐색,1,c040,svm,no_event26,0.038461538461538464,0.575
+특징 기반 모델 탐색,1,c041,svm,no_event26,0.07692307692307693,0.575
+특징 기반 모델 탐색,1,c063,svm,basic_stats18,0.3076923076923077,0.575
+특징 기반 모델 탐색,1,c086,svm,fhr_only19,0.038461538461538464,0.575
+특징 기반 모델 탐색,1,c124,xgb,events175,0.11538461538461539,0.575
+특징 기반 모델 탐색,1,c129,forest,events175,0.07692307692307693,0.575
+특징 기반 모델 탐색,2,c043,logistic,no_event26,0.16,0.4
+특징 기반 모델 탐색,2,c048,xgb,basic_stats18,0.04,0.4
+특징 기반 모델 탐색,2,c056,xgb,basic_stats18,0.4,0.4
+특징 기반 모델 탐색,2,c063,svm,basic_stats18,0.16,0.4
+특징 기반 모델 탐색,2,c108,svm,temporal159,0.04,0.4
+특징 기반 모델 탐색,2,c111,logistic,temporal159,0.12,0.4
+특징 기반 모델 탐색,2,c122,xgb,events175,0.08,0.4
+특징 기반 모델 탐색,3,c020,logistic,all34,0.12,0.375
+특징 기반 모델 탐색,3,c040,svm,no_event26,0.12,0.375
+특징 기반 모델 탐색,3,c043,logistic,no_event26,0.28,0.375
+특징 기반 모델 탐색,3,c071,xgb,fhr_only19,0.16,0.375
+특징 기반 모델 탐색,3,c121,xgb,events175,0.04,0.375
+특징 기반 모델 탐색,3,c129,forest,events175,0.2,0.375
+특징 기반 모델 탐색,3,c135,logistic,events175,0.08,0.375
+특징 기반 모델 탐색,4,c043,logistic,no_event26,0.37037037037037035,0.5
+특징 기반 모델 탐색,4,c045,hist,no_event26,0.037037037037037035,0.5
+특징 기반 모델 탐색,4,c056,xgb,basic_stats18,0.037037037037037035,0.5
+특징 기반 모델 탐색,4,c063,svm,basic_stats18,0.07407407407407407,0.5
+특징 기반 모델 탐색,4,c067,hist,basic_stats18,0.037037037037037035,0.5
+특징 기반 모델 탐색,4,c125,xgb,events175,0.3333333333333333,0.5
+특징 기반 모델 탐색,4,c129,forest,events175,0.1111111111111111,0.5
+특징 기반 모델 탐색,5,c040,svm,no_event26,0.16666666666666666,0.45
+특징 기반 모델 탐색,5,c043,logistic,no_event26,0.2,0.45
+특징 기반 모델 탐색,5,c052,xgb,basic_stats18,0.16666666666666666,0.45
+특징 기반 모델 탐색,5,c063,svm,basic_stats18,0.03333333333333333,0.45
+특징 기반 모델 탐색,5,c064,svm,basic_stats18,0.03333333333333333,0.45
+특징 기반 모델 탐색,5,c067,hist,basic_stats18,0.03333333333333333,0.45
+특징 기반 모델 탐색,5,c109,svm,temporal159,0.03333333333333333,0.45
+특징 기반 모델 탐색,5,c112,logistic,temporal159,0.03333333333333333,0.45
+특징 기반 모델 탐색,5,c121,xgb,events175,0.03333333333333333,0.45
+특징 기반 모델 탐색,5,c127,extra,events175,0.06666666666666667,0.45
+특징 기반 모델 탐색,5,c135,logistic,events175,0.03333333333333333,0.45
+특징 기반 모델 탐색,5,c137,hist,events175,0.16666666666666666,0.45
+CNN·특징 결합 확장,1,c020,logistic,all34,0.3,0.525
+CNN·특징 결합 확장,1,c040,svm,no_event26,0.03333333333333333,0.525
+CNN·특징 결합 확장,1,c041,svm,no_event26,0.06666666666666667,0.525
+CNN·특징 결합 확장,1,c063,svm,basic_stats18,0.26666666666666666,0.525
+CNN·특징 결합 확장,1,c086,svm,fhr_only19,0.03333333333333333,0.525
+CNN·특징 결합 확장,1,c129,forest,events175,0.1,0.525
+CNN·특징 결합 확장,1,n003,cnn_fusion,signal,0.16666666666666666,0.525
+CNN·특징 결합 확장,1,n011,cnn_fusion,fusion34,0.03333333333333333,0.525
+CNN·특징 결합 확장,2,c043,logistic,no_event26,0.03333333333333333,0.4
+CNN·특징 결합 확장,2,c048,xgb,basic_stats18,0.03333333333333333,0.4
+CNN·특징 결합 확장,2,c056,xgb,basic_stats18,0.3333333333333333,0.4
+CNN·특징 결합 확장,2,c063,svm,basic_stats18,0.16666666666666666,0.4
+CNN·특징 결합 확장,2,c079,xgb,fhr_only19,0.03333333333333333,0.4
+CNN·특징 결합 확장,2,c122,xgb,events175,0.03333333333333333,0.4
+CNN·특징 결합 확장,2,c135,logistic,events175,0.03333333333333333,0.4
+CNN·특징 결합 확장,2,n001,cnn_fusion,signal,0.03333333333333333,0.4
+CNN·특징 결합 확장,2,n002,cnn_fusion,signal,0.16666666666666666,0.4
+CNN·특징 결합 확장,2,n003,cnn_fusion,signal,0.03333333333333333,0.4
+CNN·특징 결합 확장,2,n007,cnn_fusion,fusion26,0.06666666666666667,0.4
+CNN·특징 결합 확장,2,n011,cnn_fusion,fusion34,0.03333333333333333,0.4
+CNN·특징 결합 확장,3,c020,logistic,all34,0.13333333333333333,0.4
+CNN·특징 결합 확장,3,c040,svm,no_event26,0.13333333333333333,0.4
+CNN·특징 결합 확장,3,c043,logistic,no_event26,0.2,0.4
+CNN·특징 결합 확장,3,c071,xgb,fhr_only19,0.16666666666666666,0.4
+CNN·특징 결합 확장,3,c121,xgb,events175,0.03333333333333333,0.4
+CNN·특징 결합 확장,3,c129,forest,events175,0.16666666666666666,0.4
+CNN·특징 결합 확장,3,c135,logistic,events175,0.06666666666666667,0.4
+CNN·특징 결합 확장,3,n006,cnn_fusion,fusion26,0.03333333333333333,0.4
+CNN·특징 결합 확장,3,n011,cnn_fusion,fusion34,0.06666666666666667,0.4
+CNN·특징 결합 확장,4,c043,logistic,no_event26,0.3333333333333333,0.55
+CNN·특징 결합 확장,4,c045,hist,no_event26,0.03333333333333333,0.55
+CNN·특징 결합 확장,4,c056,xgb,basic_stats18,0.06666666666666667,0.55
+CNN·특징 결합 확장,4,c063,svm,basic_stats18,0.06666666666666667,0.55
+CNN·특징 결합 확장,4,c067,hist,basic_stats18,0.03333333333333333,0.55
+CNN·특징 결합 확장,4,c125,xgb,events175,0.3333333333333333,0.55
+CNN·특징 결합 확장,4,c129,forest,events175,0.06666666666666667,0.55
+CNN·특징 결합 확장,4,n007,cnn_fusion,fusion26,0.06666666666666667,0.55
+CNN·특징 결합 확장,5,c020,logistic,all34,0.06666666666666667,0.475
+CNN·특징 결합 확장,5,c040,svm,no_event26,0.16666666666666666,0.475
+CNN·특징 결합 확장,5,c048,xgb,basic_stats18,0.06666666666666667,0.475
+CNN·특징 결합 확장,5,c063,svm,basic_stats18,0.03333333333333333,0.475
+CNN·특징 결합 확장,5,c067,hist,basic_stats18,0.1,0.475
+CNN·특징 결합 확장,5,c130,svm,events175,0.03333333333333333,0.475
+CNN·특징 결합 확장,5,c135,logistic,events175,0.03333333333333333,0.475
+CNN·특징 결합 확장,5,c137,hist,events175,0.2,0.475
+CNN·특징 결합 확장,5,n003,cnn_fusion,signal,0.03333333333333333,0.475
+CNN·특징 결합 확장,5,n007,cnn_fusion,fusion26,0.1,0.475
+CNN·특징 결합 확장,5,n011,cnn_fusion,fusion34,0.16666666666666666,0.475
+CatBoost 확장,1,c020,logistic,all34,0.3076923076923077,0.5
+CatBoost 확장,1,c040,svm,no_event26,0.07692307692307693,0.5
+CatBoost 확장,1,c041,svm,no_event26,0.07692307692307693,0.5
+CatBoost 확장,1,c063,svm,basic_stats18,0.11538461538461539,0.5
+CatBoost 확장,1,c124,xgb,events175,0.038461538461538464,0.5
+CatBoost 확장,1,c129,forest,events175,0.038461538461538464,0.5
+CatBoost 확장,1,c138,catboost,basic_stats18,0.2692307692307692,0.5
+CatBoost 확장,1,c159,catboost,events175,0.07692307692307693,0.5
+CatBoost 확장,2,c043,logistic,no_event26,0.16,0.4
+CatBoost 확장,2,c048,xgb,basic_stats18,0.04,0.4
+CatBoost 확장,2,c056,xgb,basic_stats18,0.36,0.4
+CatBoost 확장,2,c063,svm,basic_stats18,0.16,0.4
+CatBoost 확장,2,c108,svm,temporal159,0.04,0.4
+CatBoost 확장,2,c111,logistic,temporal159,0.12,0.4
+CatBoost 확장,2,c122,xgb,events175,0.08,0.4
+CatBoost 확장,2,c141,catboost,basic_stats18,0.04,0.4
+CatBoost 확장,3,c020,logistic,all34,0.13333333333333333,0.425
+CatBoost 확장,3,c040,svm,no_event26,0.06666666666666667,0.425
+CatBoost 확장,3,c043,logistic,no_event26,0.2,0.425
+CatBoost 확장,3,c129,forest,events175,0.16666666666666666,0.425
+CatBoost 확장,3,c135,logistic,events175,0.1,0.425
+CatBoost 확장,3,c141,catboost,basic_stats18,0.16666666666666666,0.425
+CatBoost 확장,3,c144,catboost,no_event26,0.06666666666666667,0.425
+CatBoost 확장,3,c156,catboost,events175,0.1,0.425
+CatBoost 확장,4,c043,logistic,no_event26,0.3333333333333333,0.5
+CatBoost 확장,4,c063,svm,basic_stats18,0.03333333333333333,0.5
+CatBoost 확장,4,c125,xgb,events175,0.3333333333333333,0.5
+CatBoost 확장,4,c129,forest,events175,0.1,0.5
+CatBoost 확장,4,c138,catboost,basic_stats18,0.03333333333333333,0.5
+CatBoost 확장,4,c147,catboost,no_event26,0.16666666666666666,0.5
+CatBoost 확장,5,c040,svm,no_event26,0.1,0.5
+CatBoost 확장,5,c043,logistic,no_event26,0.2,0.5
+CatBoost 확장,5,c063,svm,basic_stats18,0.03333333333333333,0.5
+CatBoost 확장,5,c109,svm,temporal159,0.03333333333333333,0.5
+CatBoost 확장,5,c112,logistic,temporal159,0.06666666666666667,0.5
+CatBoost 확장,5,c127,extra,events175,0.06666666666666667,0.5
+CatBoost 확장,5,c140,catboost,basic_stats18,0.16666666666666666,0.5
+CatBoost 확장,5,c142,catboost,basic_stats18,0.06666666666666667,0.5
+CatBoost 확장,5,c143,catboost,basic_stats18,0.06666666666666667,0.5
+CatBoost 확장,5,c157,catboost,events175,0.03333333333333333,0.5
+CatBoost 확장,5,c159,catboost,events175,0.13333333333333333,0.5
+CatBoost 확장,5,c161,catboost,events175,0.03333333333333333,0.5

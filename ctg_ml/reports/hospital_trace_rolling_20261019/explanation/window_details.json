@@ -1,0 +1,20 @@
+[
+  {
+    "window": "앞 구간",
+    "start_seconds": 0.0,
+    "end_seconds": 1800.0,
+    "valid_seconds": 1677.25,
+    "below110_valid_seconds": 344.25,
+    "yellow_fraction": 0.22652777777777777,
+    "red_fraction": 0.06819444444444445
+  },
+  {
+    "window": "뒤 구간",
+    "start_seconds": 2015.0,
+    "end_seconds": 3815.0,
+    "valid_seconds": 1627.25,
+    "below110_valid_seconds": 14.75,
+    "yellow_fraction": 0.1288888888888889,
+    "red_fraction": 0.09597222222222222
+  }
+]

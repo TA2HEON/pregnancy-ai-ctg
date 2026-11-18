@@ -1,0 +1,59 @@
+{
+  "windows": 35,
+  "normal": 11,
+  "review": 24,
+  "insufficient": 0,
+  "score_min": 0.011150489002466202,
+  "score_max": 0.9335215210914611,
+  "source_sha256": "31543ac1ecfd65d60f16e0e0498b4754cb01c5c68e4b2a994963e3ea828bee49",
+  "source": "C:\\Users\\user\\Desktop\\Trace+raw+data.xlsx",
+  "models": [
+    {
+      "path": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_1\\finetuned.pkl",
+      "sha256": "a373087a23eacd3a5e5741b145d80abc1308e2191ba6bd874391933c91d589b8"
+    },
+    {
+      "path": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_1\\selected_weights.ckpt",
+      "sha256": "2dc10f8ebba49d917725e41ed311b1f44a8960edb0fd96e128178e144af7c382"
+    },
+    {
+      "path": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_2\\finetuned.pkl",
+      "sha256": "5bd7a6196bb6d578710bcba1c745301a214e7296f24e863283474feb349cb402"
+    },
+    {
+      "path": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_2\\selected_weights.ckpt",
+      "sha256": "8e870cf21e4f9333264fbffde7f052fb75ee9be212a9f094147c0ccab1bd02b1"
+    },
+    {
+      "path": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_3\\finetuned.pkl",
+      "sha256": "76357f26ca2c2d282341544fbac523104a0af1315449aebfadb28954e314b48e"
+    },
+    {
+      "path": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_3\\selected_weights.ckpt",
+      "sha256": "451160f3f3e1cdca50c718c51cef48d16431899ef69ac32e1dafdca6fada2299"
+    },
+    {
+      "path": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_4\\finetuned.pkl",
+      "sha256": "0237330f796821c8e7cb523a9e1fc1e350959ac0b055f6aa1908ef16cab64ae1"
+    },
+    {
+      "path": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_4\\selected_weights.ckpt",
+      "sha256": "a231f3fb94007aebda4ad48eb91e217c750f6f7881fb6a4ca75bd5666dd2ced7"
+    },
+    {
+      "path": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_5\\finetuned.pkl",
+      "sha256": "cc0d65f1de98df02db5a8570d7e8f636e88e21c8ad9106439777a9a8b363a48a"
+    },
+    {
+      "path": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_5\\selected_weights.ckpt",
+      "sha256": "8cef14f2e1f26266d30e52d8353c4f62d9b92a26e37184e8f30bdced858e15a0"
+    }
+  ],
+  "aggregation": "Arithmetic mean of five saved fold models; threshold 0.5; no tuning",
+  "sampling": "250 ms; 7200 samples per window; 1 minute stride plus final 63:35 endpoint",
+  "quality": "Original masks preserved; SIG1 summarized only, yellow not removed; quality gate FHR and UC >=50%",
+  "limitations": "No reference diagnosis. Overlapping windows are not independent patients. Ensemble has no separately measured accuracy. Training used intrapartum step2 windows; clinical context of this file unknown.",
+  "no_training": true,
+  "no_outbound_connections": true,
+  "original_files_unchanged": true
+}

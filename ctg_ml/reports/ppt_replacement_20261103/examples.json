@@ -1,0 +1,26 @@
+{
+  "model": "baseline temporal36, n_estimators8",
+  "evaluation": "repeat01, split seed101, 5-fold out-of-fold",
+  "selection": "Record1110 selected from repeat01 suspicious-to-pathological errors for FHR coverage>99%, UC coverage100%, no UC zeros, and UC standard deviation>18 in every5minute block. Illustrative selected examples, not an unbiased performance sample.",
+  "cases": [
+    {
+      "file": "01_suspicious_to_pathological_CTU1110.png",
+      "record_id": 1110,
+      "label": "의심",
+      "prediction": "병적",
+      "votes": [
+        1,
+        6,
+        2
+      ],
+      "repeat_prediction_count": 9,
+      "fold": 2,
+      "probabilities": [
+        0.0047953053237057034,
+        0.31436856878470104,
+        0.6808361258915933
+      ],
+      "fhr_valid_fraction": 0.9911110997200012
+    }
+  ]
+}

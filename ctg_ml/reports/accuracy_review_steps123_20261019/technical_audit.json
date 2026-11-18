@@ -1,0 +1,27 @@
+{
+  "all_records": 468,
+  "raw_input_exact_matches": 468,
+  "feature_cache_matches": 468,
+  "max_feature_delta": 0.0,
+  "label_matches": 468,
+  "fold_membership_matches": 468,
+  "policy_conflicts": 11,
+  "binary_ties": 2,
+  "high_agreement_errors": 14,
+  "controls": 14,
+  "boundary_sources": {
+    "Pos. II.st.": 456,
+    "record_end_no_stage2": 12
+  },
+  "error_boundary_sources": {
+    "Pos. II.st.": 12,
+    "record_end_no_stage2": 2
+  },
+  "errors_with_partial_second_loss": 13,
+  "errors_with_missing_features": 1,
+  "errors_with_low_positive_fhr": 1,
+  "errors_with_repeat_disagreement": 3,
+  "clinical_alignment_confirmed": false,
+  "no_training": true,
+  "no_label_changes": true
+}

@@ -1,0 +1,6 @@
+{
+  "records": 552,
+  "policy": "First row for each(record,expert), consistent with model; repeated reads not additional experts",
+  "step4_excluded": "Outcome prediction, not CTG grade",
+  "intervals": "Reconstructed from header stageII position; -1 uses record end; not independent annotation timestamps"
+}

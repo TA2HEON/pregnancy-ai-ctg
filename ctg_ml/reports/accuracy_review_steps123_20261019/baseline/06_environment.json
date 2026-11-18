@@ -1,0 +1,14 @@
+{
+  "python": "3.13.5",
+  "packages": {
+    "tabicl": "2.2.0",
+    "torch": "2.6.0+cu124",
+    "transformers": "4.57.1",
+    "numpy": "2.3.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.7.2",
+    "matplotlib": "3.11.2"
+  },
+  "audit_code_sha256": "972f052cc6700d902a1617979aca2aefab42676724b7e9e9f567e5940e14ca74",
+  "report_code_sha256": "9486193fbc7fcfba71a884f68df889c725e020079151c3394db22a8fa91fdae5"
+}

@@ -1,0 +1,12 @@
+import fs from 'node:fs/promises';
+import {pathToFileURL} from 'node:url';
+const runtime='C:/Program Files/WindowsApps/OpenAI.CodexPrimaryRuntime.v26-1110-778-0_26.1110.778.0_x64__3k8sg7r9htsxt/dependencies';
+process.env.RUNTIME_NODE_MODULES=runtime+'/node/node_modules';
+const skill='C:/Users/user/.codex/plugins/cache/openai-primary-runtime/presentations/26.1110.11258/skills/presentations';
+const {importRuntimeModule}=await import(pathToFileURL(skill+'/container_tools/runtime_helpers.mjs').href);
+const {PresentationFile,FileBlob}=await importRuntimeModule('@oai/artifact-tool');
+const file='C:/Users/user/Documents/ChatGPT/임산부 AI/output/CTG_의료진협의_연구현황_TASK범위_2026.11.12.pptx';
+const p=await PresentationFile.importPptx(await FileBlob.load(file));
+const png=await p.export({slide:p.slides.getItem(2),format:'png',scale:1});
+await fs.writeFile(new URL('./final-slide3.png',import.meta.url),new Uint8Array(await png.arrayBuffer()));
+console.log(JSON.stringify({slideCount:p.slides.items.length,notesCount:p.slides.items.filter(x=>x.speakerNotes.text).length}));

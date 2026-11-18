@@ -1,0 +1,121 @@
+{
+  "model": "baseline temporal36, n_estimators8",
+  "evaluation": "repeat01, split seed101, 5-fold out-of-fold",
+  "selection": "Within each true/predicted pair in repeat01, maximize same prediction count across10 repeats; tie: higher valid FHR fraction, then lower record ID. Illustrative selected examples, not an unbiased performance sample.",
+  "cases": [
+    {
+      "file": "01_normal_correct_CTU1092.png",
+      "record_id": 1092,
+      "label": "정상",
+      "prediction": "정상",
+      "votes": [
+        8,
+        1,
+        0
+      ],
+      "repeat_prediction_count": 10,
+      "fold": 3,
+      "probabilities": [
+        0.9266876972910334,
+        0.07302293767721467,
+        0.00028936503175192984
+      ],
+      "fhr_valid_fraction": 1.0
+    },
+    {
+      "file": "02_suspicious_correct_CTU1103.png",
+      "record_id": 1103,
+      "label": "의심",
+      "prediction": "의심",
+      "votes": [
+        2,
+        6,
+        1
+      ],
+      "repeat_prediction_count": 10,
+      "fold": 1,
+      "probabilities": [
+        0.07407568505519159,
+        0.6040219158533501,
+        0.3219023990914583
+      ],
+      "fhr_valid_fraction": 1.0
+    },
+    {
+      "file": "03_pathological_correct_CTU1101.png",
+      "record_id": 1101,
+      "label": "병적",
+      "prediction": "병적",
+      "votes": [
+        0,
+        3,
+        6
+      ],
+      "repeat_prediction_count": 10,
+      "fold": 3,
+      "probabilities": [
+        0.0007149144754014702,
+        0.23694154938761483,
+        0.7623435361369837
+      ],
+      "fhr_valid_fraction": 1.0
+    },
+    {
+      "file": "04_suspicious_to_pathological_CTU1188.png",
+      "record_id": 1188,
+      "label": "의심",
+      "prediction": "병적",
+      "votes": [
+        1,
+        5,
+        3
+      ],
+      "repeat_prediction_count": 10,
+      "fold": 5,
+      "probabilities": [
+        0.009093082450654752,
+        0.30226954620714597,
+        0.6886373713421993
+      ],
+      "fhr_valid_fraction": 1.0
+    },
+    {
+      "file": "05_pathological_to_suspicious_CTU1109.png",
+      "record_id": 1109,
+      "label": "병적",
+      "prediction": "의심",
+      "votes": [
+        0,
+        4,
+        5
+      ],
+      "repeat_prediction_count": 10,
+      "fold": 4,
+      "probabilities": [
+        0.2253654796466762,
+        0.6898071457531834,
+        0.08482737460014039
+      ],
+      "fhr_valid_fraction": 0.9981944561004639
+    },
+    {
+      "file": "06_normal_to_suspicious_CTU1197.png",
+      "record_id": 1197,
+      "label": "정상",
+      "prediction": "의심",
+      "votes": [
+        4,
+        3,
+        2
+      ],
+      "repeat_prediction_count": 10,
+      "fold": 2,
+      "probabilities": [
+        0.4663284147356729,
+        0.5205296568634283,
+        0.013141928400898829
+      ],
+      "fhr_valid_fraction": 1.0
+    }
+  ]
+}

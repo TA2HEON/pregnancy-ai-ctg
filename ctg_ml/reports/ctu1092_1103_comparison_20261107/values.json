@@ -1,0 +1,102 @@
+[
+  {
+    "record_id": 1092,
+    "span": [
+      30.0,
+      60.0
+    ],
+    "votes": [
+      8,
+      1,
+      0
+    ],
+    "features": {
+      "fhr_valid_fraction": 1.0,
+      "fhr_longest_invalid_seconds": 0.0,
+      "fhr_p5": 108.0,
+      "fhr_p25": 114.5,
+      "fhr_p50": 119.0,
+      "fhr_p75": 125.5,
+      "fhr_p95": 139.0,
+      "fhr_std": 9.28548526763916,
+      "fhr_successive_difference_rms": 2.363103151321411,
+      "uc_valid_fraction": 1.0,
+      "uc_longest_invalid_seconds": 0.0,
+      "uc_p5": 0.0,
+      "uc_p25": 9.0,
+      "uc_p50": 16.0,
+      "uc_p75": 33.0,
+      "uc_p95": 77.0,
+      "uc_std": 23.382539749145508,
+      "uc_successive_difference_rms": 2.057852029800415,
+      "fhr_fraction_below_110": 0.08319444209337234,
+      "fhr_fraction_above_160": 0.0,
+      "fhr_median_minute_p90_range": 24.781253814697266,
+      "fhr_minute_median_slope": 0.028642935678362846,
+      "uc_peak_count_proxy": 14.0,
+      "fhr_uc_correlation_lag_0s": -0.007822956889867783,
+      "fhr_uc_correlation_lag_30s": -0.11330167949199677,
+      "fhr_uc_correlation_lag_60s": -0.09765118360519409,
+      "residual_minute_range_median": 16.493749618530273,
+      "residual_minute_low_fraction": 0.0,
+      "residual_low_longest_minutes": 0.0,
+      "minute_median_min": 113.03125,
+      "minute_median_max": 134.3125,
+      "minute_median_range": 21.28125,
+      "low110_longest_seconds": 12.0,
+      "high160_longest_seconds": 0.0,
+      "usable_second_fraction": 1.0,
+      "residual_minute_range_min": 6.956250190734863
+    }
+  },
+  {
+    "record_id": 1103,
+    "span": [
+      30.0,
+      60.0
+    ],
+    "votes": [
+      2,
+      6,
+      1
+    ],
+    "features": {
+      "fhr_valid_fraction": 1.0,
+      "fhr_longest_invalid_seconds": 0.0,
+      "fhr_p5": 139.0,
+      "fhr_p25": 142.25,
+      "fhr_p50": 144.25,
+      "fhr_p75": 146.25,
+      "fhr_p95": 149.25,
+      "fhr_std": 3.4797234535217285,
+      "fhr_successive_difference_rms": 0.6577854156494141,
+      "uc_valid_fraction": 1.0,
+      "uc_longest_invalid_seconds": 0.0,
+      "uc_p5": 0.0,
+      "uc_p25": 2.0,
+      "uc_p50": 13.0,
+      "uc_p75": 35.0,
+      "uc_p95": 100.0,
+      "uc_std": 28.63161277770996,
+      "uc_successive_difference_rms": 2.970008134841919,
+      "fhr_fraction_below_110": 0.0,
+      "fhr_fraction_above_160": 0.0,
+      "fhr_median_minute_p90_range": 7.0,
+      "fhr_minute_median_slope": 0.002419354859739542,
+      "uc_peak_count_proxy": 18.0,
+      "fhr_uc_correlation_lag_0s": -0.05255156010389328,
+      "fhr_uc_correlation_lag_30s": -0.11343962699174881,
+      "fhr_uc_correlation_lag_60s": 0.0928635522723198,
+      "residual_minute_range_median": 3.128124952316284,
+      "residual_minute_low_fraction": 0.7666666507720947,
+      "residual_low_longest_minutes": 12.0,
+      "minute_median_min": 140.5625,
+      "minute_median_max": 148.5,
+      "minute_median_range": 7.9375,
+      "low110_longest_seconds": 0.0,
+      "high160_longest_seconds": 0.0,
+      "usable_second_fraction": 1.0,
+      "residual_minute_range_min": 1.5
+    }
+  }
+]

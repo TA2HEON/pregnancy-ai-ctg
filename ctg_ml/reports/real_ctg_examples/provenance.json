@@ -1,0 +1,60 @@
+{
+  "selection": "Training records only; both channel valid fractions >95%; highest votes for original class, then lowest record ID. No model predictions used. Illustrative high-agreement examples, not a representative sample.",
+  "source_sha256": {
+    "zip_path": "50619d820bd35856674c688ab77fb0ea46e61276c57e8795b2a1b81a45f07525",
+    "annotations_path": "6a2890186d63d4c6d44aa0f872f9854c4d574c754ea877d01fdd70f2e58604fc"
+  },
+  "dataset_sha256": "4a5a7fbe056d26618eff833412935c3735068fd1b9427e5e7c4debb1e49011be",
+  "raw_matches_training_tensor": true,
+  "records": [
+    {
+      "record_id": 1108,
+      "original_class": 0,
+      "binary_class": 0,
+      "expert_votes": {
+        "1": 9
+      },
+      "source_split": "train",
+      "start_sample": 7200,
+      "end_sample": 14400,
+      "boundary_source": "Pos. II.st.",
+      "quality": {
+        "fhr_valid_fraction": 0.9688888888888889,
+        "uc_valid_fraction": 1.0
+      }
+    },
+    {
+      "record_id": 1139,
+      "original_class": 1,
+      "binary_class": 1,
+      "expert_votes": {
+        "2": 8,
+        "3": 1
+      },
+      "source_split": "train",
+      "start_sample": 7200,
+      "end_sample": 14400,
+      "boundary_source": "Pos. II.st.",
+      "quality": {
+        "fhr_valid_fraction": 0.9920833333333333,
+        "uc_valid_fraction": 1.0
+      }
+    },
+    {
+      "record_id": 1155,
+      "original_class": 2,
+      "binary_class": 1,
+      "expert_votes": {
+        "3": 9
+      },
+      "source_split": "train",
+      "start_sample": 7200,
+      "end_sample": 14400,
+      "boundary_source": "Pos. II.st.",
+      "quality": {
+        "fhr_valid_fraction": 0.9943055555555556,
+        "uc_valid_fraction": 1.0
+      }
+    }
+  ]
+}

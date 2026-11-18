@@ -1,0 +1,11 @@
+{
+  "records": 552,
+  "unique_ids": 552,
+  "source": "Original WFDB full record,4Hz; not30min model windows",
+  "data_files": 552,
+  "images": 552,
+  "minimum_minutes": 60.0,
+  "maximum_minutes": 90.083,
+  "labels_included": false,
+  "interpolation": false
+}

@@ -1,0 +1,267 @@
+{
+  "date": "2026-10-19 Asia/Seoul",
+  "status": "Frozen comparison baseline; not independent external validation",
+  "metrics": {
+    "n": 468,
+    "correct": 378,
+    "accuracy": 0.8076923076923077,
+    "confusion_matrix": [
+      [
+        145,
+        45
+      ],
+      [
+        45,
+        233
+      ]
+    ],
+    "review_recall": 0.8381294964028777,
+    "normal_fpr": 0.23684210526315788,
+    "roc_auc": 0.8926542976145401
+  },
+  "threshold": 0.5,
+  "feature_group": "no_event26",
+  "label_rule": "Step2, first CSV row per expert, unique 3-class plurality, minimum 5 valid experts, then binary merge",
+  "source_manifest": [
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\finetuned_oof_predictions.csv",
+      "snapshot": "baseline\\00_finetuned_oof_predictions.csv",
+      "sha256": "79a2ffee718b1b0f0c59fc54496d1d72f2364fd56d7063fdefdaf1ad714eda6c"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\pretrained_oof_predictions.csv",
+      "snapshot": "baseline\\01_pretrained_oof_predictions.csv",
+      "sha256": "00a6ffe3932dbf62a18ef43f68bf789b7ee9f28cc1b628ddaf7077d05c51a148"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\results.json",
+      "snapshot": "baseline\\02_results.json",
+      "sha256": "550d52f6ea75471ef16d1f76414aff848d337165e5ef6cd373366700b3a0e594"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\protocol.json",
+      "snapshot": "baseline\\03_protocol.json",
+      "sha256": "d4f9a85d9dfeaeee676cf1cbd1cfe2e15b8f5212643c70c88ffcb65bf531d54c"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\selection_lock.json",
+      "snapshot": "baseline\\04_selection_lock.json",
+      "sha256": "2caedec206f18f44469e85d83bf60eb7c176c4138fde2174b0805d1b8459cb36"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\audit.json",
+      "snapshot": "baseline\\05_audit.json",
+      "sha256": "9392a58bb2f1895fb9c99517059fd583f827ca6a0c081d8f4fd043ec5ad31ab0"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\environment.json",
+      "snapshot": "baseline\\06_environment.json",
+      "sha256": "2fa9fc5b8907408ae8d54074a1e667af79e9b383244c0327177b1e553f771f9b"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\config.json",
+      "snapshot": "baseline\\07_config.json",
+      "sha256": "b747ac796d8d88913b1af2877e29d382f34eb04b5ced8a5e9e3113627104eb38"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\artifacts\\step2_plurality\\manifest.csv",
+      "snapshot": "baseline\\08_manifest.csv",
+      "sha256": "5b3c2f3ef63a531df9745ac1eee1f4984bc3f4ca33b7778a0218aafdd77a43b8"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\artifacts\\step2_plurality\\dataset_summary.json",
+      "snapshot": "baseline\\09_dataset_summary.json",
+      "sha256": "e568a50aa58b9b93b7f2505f10db940a65ba3e7ac92c57f0738711b5b57c0f81"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ExpertAnnCTU-UHB-CTG_20150203.csv",
+      "snapshot": "baseline\\10_ExpertAnnCTU-UHB-CTG_20150203.csv",
+      "sha256": "6a2890186d63d4c6d44aa0f872f9854c4d574c754ea877d01fdd70f2e58604fc"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\ctg\\data.py",
+      "snapshot": "baseline\\11_data.py",
+      "sha256": "28e70d2c572c34e6a5262b7e2f19f79c10161dbb7baadc93358eab7e3eee7f01"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\ctg\\features.py",
+      "snapshot": "baseline\\12_features.py",
+      "sha256": "11c1cd88f314926fcd1c52cf6bf57d8339e812a87c7c3a45291300ca11319678"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\finetune_tabicl_local.py",
+      "snapshot": "baseline\\13_finetune_tabicl_local.py",
+      "sha256": "972f052cc6700d902a1617979aca2aefab42676724b7e9e9f567e5940e14ca74"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\prepare_accuracy_review.py",
+      "snapshot": "baseline\\14_prepare_accuracy_review.py",
+      "sha256": "49c4893b9491bb67ae07446772f7fedc6a0733507b84a9221a6604e62f6b53b3"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_1\\selection.json",
+      "snapshot": "baseline\\15_selection.json",
+      "sha256": "440952db432d8285a7fc7eb440eeffe1a3f2fde0929c10195cb80708f94e4ffa"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_1\\history.json",
+      "snapshot": "baseline\\16_history.json",
+      "sha256": "a86416df086500ce52eb99e937d2d4b74c7fbb67d6fe4be2f35852045fe15775"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_2\\selection.json",
+      "snapshot": "baseline\\17_selection.json",
+      "sha256": "139f8ccd8a508497c81d250cfe9087a5e20241fb53c74b7470af4c47a8f7d070"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_2\\history.json",
+      "snapshot": "baseline\\18_history.json",
+      "sha256": "6ae5cbb99669764bb84fb72da7c26be58d777de511c5a574f5b749694d1da34c"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_3\\selection.json",
+      "snapshot": "baseline\\19_selection.json",
+      "sha256": "003c522f05173b4ab94cc7109cc90ce8f7abe649831708a86e709fb19f71e15d"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_3\\history.json",
+      "snapshot": "baseline\\20_history.json",
+      "sha256": "87e3b4bd18e3b89ca1460267c97a9003709ac34f44538dd3dfed923ab70f7c9c"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_4\\selection.json",
+      "snapshot": "baseline\\21_selection.json",
+      "sha256": "b3d9566dbdb6bc38313428913b607d7e4860b2877cb8571c2fe396dc4ad83b9d"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_4\\history.json",
+      "snapshot": "baseline\\22_history.json",
+      "sha256": "7d79e532e9da6da73b4072fac63c2d1991948e20714505e1e201eee8eb0710b6"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_5\\selection.json",
+      "snapshot": "baseline\\23_selection.json",
+      "sha256": "03f5bf49f0d407c07c12450ef5979a0e1215753a182fba86d9dd0699bde10587"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_5\\history.json",
+      "snapshot": "baseline\\24_history.json",
+      "sha256": "532cc96d995351c834211bf582b39ff85cc6db49f287b0999cbbf128b733abf6"
+    },
+    {
+      "source": "C:\\Users\\user\\Downloads\\ctu-chb-intrapartum-cardiotocography-database-1.0.0.zip",
+      "snapshot": null,
+      "sha256": "50619d820bd35856674c688ab77fb0ea46e61276c57e8795b2a1b81a45f07525"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\artifacts\\step2_plurality\\dataset.npz",
+      "snapshot": null,
+      "sha256": "4a5a7fbe056d26618eff833412935c3735068fd1b9427e5e7c4debb1e49011be"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\broad_nested_local_v1\\features.npz",
+      "snapshot": null,
+      "sha256": "c0ffcefe0904adfad071e96b9bf8faf4e8ca8749e1d8f65d90ee1887c5203d93"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_1\\best.ckpt",
+      "snapshot": null,
+      "sha256": "af51c00e7e73077784264f9c68ce0654a9ba5409683c2bf742a23a1a0922446b"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_1\\selected_weights.ckpt",
+      "snapshot": null,
+      "sha256": "2dc10f8ebba49d917725e41ed311b1f44a8960edb0fd96e128178e144af7c382"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_2\\best.ckpt",
+      "snapshot": null,
+      "sha256": "0ba710aa3d856f30bb1aca6056e47eb2ae94f3254af77f93a020af7efcfc635c"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_2\\selected_weights.ckpt",
+      "snapshot": null,
+      "sha256": "8e870cf21e4f9333264fbffde7f052fb75ee9be212a9f094147c0ccab1bd02b1"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_3\\best.ckpt",
+      "snapshot": null,
+      "sha256": "b289b9b46ac4cd4f8f35c1132619f5c98bc97a76a73826b6f360cd6e794cc849"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_3\\selected_weights.ckpt",
+      "snapshot": null,
+      "sha256": "451160f3f3e1cdca50c718c51cef48d16431899ef69ac32e1dafdca6fada2299"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_4\\best.ckpt",
+      "snapshot": null,
+      "sha256": "b2f0347cdda1b6e99f8cfe2e696c6c7733dcc80dce01ac10d45c54cd6985612f"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_4\\selected_weights.ckpt",
+      "snapshot": null,
+      "sha256": "a231f3fb94007aebda4ad48eb91e217c750f6f7881fb6a4ca75bd5666dd2ced7"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_5\\best.ckpt",
+      "snapshot": null,
+      "sha256": "0e3a6eaaaf3703ba7f16d29f6b07f92cd3995fe2574051ac318c202f5401368c"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_5\\selected_weights.ckpt",
+      "snapshot": null,
+      "sha256": "8cef14f2e1f26266d30e52d8353c4f62d9b92a26e37184e8f30bdced858e15a0"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_1\\finetuned.pkl",
+      "snapshot": null,
+      "sha256": "a373087a23eacd3a5e5741b145d80abc1308e2191ba6bd874391933c91d589b8"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_1\\pretrained.pkl",
+      "snapshot": null,
+      "sha256": "4a3fdc9ffed48c01df9c95ea89b23855510103c54eb726baeeaf826cfbc84418"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_2\\finetuned.pkl",
+      "snapshot": null,
+      "sha256": "5bd7a6196bb6d578710bcba1c745301a214e7296f24e863283474feb349cb402"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_2\\pretrained.pkl",
+      "snapshot": null,
+      "sha256": "5c86eddb285968820e603b518d2d3d5c1ed90f74ec7471e739418a08597b8331"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_3\\finetuned.pkl",
+      "snapshot": null,
+      "sha256": "76357f26ca2c2d282341544fbac523104a0af1315449aebfadb28954e314b48e"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_3\\pretrained.pkl",
+      "snapshot": null,
+      "sha256": "d75a7361bab4a827b08f21ddfc262cf289d663a184393e72a77c2467875befcb"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_4\\finetuned.pkl",
+      "snapshot": null,
+      "sha256": "0237330f796821c8e7cb523a9e1fc1e350959ac0b055f6aa1908ef16cab64ae1"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_4\\pretrained.pkl",
+      "snapshot": null,
+      "sha256": "8e34e81731288928abde65859ab385bf771ff36fe594b0f3321a69e0e34e7521"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_5\\finetuned.pkl",
+      "snapshot": null,
+      "sha256": "cc0d65f1de98df02db5a8570d7e8f636e88e21c8ad9106439777a9a8b363a48a"
+    },
+    {
+      "source": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_finetune_cpu_20261019\\fold_5\\pretrained.pkl",
+      "snapshot": null,
+      "sha256": "75989cfce4746fd7335477d532e9f1470bf132ca3a414177dd662cf107daab47"
+    }
+  ]
+}

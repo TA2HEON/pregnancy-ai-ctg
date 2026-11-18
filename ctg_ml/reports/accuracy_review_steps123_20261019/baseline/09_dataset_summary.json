@@ -1,0 +1,114 @@
+{
+  "config": {
+    "zip_path": "C:\\Users\\user\\Downloads\\ctu-chb-intrapartum-cardiotocography-database-1.0.0.zip",
+    "annotations_path": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ExpertAnnCTU-UHB-CTG_20150203.csv",
+    "artifact_dir": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\artifacts\\step2_plurality",
+    "run_dir": "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\step2_plurality_seed42",
+    "seed": 42,
+    "label_policy": "plurality",
+    "repeat_policy": "first",
+    "min_valid_experts": 5,
+    "min_fhr_valid_fraction": 0.5,
+    "min_uc_valid_fraction": 0.5,
+    "validation_fraction": 0.2,
+    "test_fraction": 0.2,
+    "cnn": {
+      "epochs": 60,
+      "patience": 12,
+      "batch_size": 32,
+      "learning_rate": 0.001,
+      "weight_decay": 0.001,
+      "dropout": 0.2
+    },
+    "xgboost": {
+      "n_estimators": 600,
+      "max_depth": 3,
+      "learning_rate": 0.03,
+      "min_child_weight": 3,
+      "subsample": 0.8,
+      "colsample_bytree": 0.8,
+      "reg_lambda": 5.0,
+      "early_stopping_rounds": 40
+    }
+  },
+  "preprocess_version": "4hz-fixedscale-masks-v1",
+  "class_names": [
+    "normal",
+    "suspicious",
+    "pathological"
+  ],
+  "source_sha256": {
+    "zip_path": "50619d820bd35856674c688ab77fb0ea46e61276c57e8795b2a1b81a45f07525",
+    "annotations_path": "6a2890186d63d4c6d44aa0f872f9854c4d574c754ea877d01fdd70f2e58604fc"
+  },
+  "dataset_sha256": "4a5a7fbe056d26618eff833412935c3735068fd1b9427e5e7c4debb1e49011be",
+  "feature_names": [
+    "fhr_valid_fraction",
+    "fhr_longest_invalid_seconds",
+    "fhr_p5",
+    "fhr_p25",
+    "fhr_p50",
+    "fhr_p75",
+    "fhr_p95",
+    "fhr_std",
+    "fhr_successive_difference_rms",
+    "uc_valid_fraction",
+    "uc_longest_invalid_seconds",
+    "uc_p5",
+    "uc_p25",
+    "uc_p50",
+    "uc_p75",
+    "uc_p95",
+    "uc_std",
+    "uc_successive_difference_rms",
+    "fhr_fraction_below_110",
+    "fhr_fraction_above_160",
+    "fhr_median_minute_p90_range",
+    "fhr_minute_median_slope",
+    "below_median_event_count_proxy",
+    "below_median_event_seconds_proxy",
+    "below_median_max_event_seconds_proxy",
+    "below_median_event_area_proxy",
+    "above_median_event_count_proxy",
+    "above_median_event_seconds_proxy",
+    "above_median_max_event_seconds_proxy",
+    "above_median_event_area_proxy",
+    "uc_peak_count_proxy",
+    "fhr_uc_correlation_lag_0s",
+    "fhr_uc_correlation_lag_30s",
+    "fhr_uc_correlation_lag_60s"
+  ],
+  "raw_record_count": 552,
+  "included_records": 468,
+  "status_counts": {
+    "vote_tie": 52,
+    "included": 468,
+    "too_few_valid_experts": 1,
+    "insufficient_fhr": 31
+  },
+  "class_counts": {
+    "normal": 190,
+    "suspicious": 216,
+    "pathological": 62
+  },
+  "split_counts": {
+    "train": {
+      "normal": 114,
+      "suspicious": 129,
+      "pathological": 37
+    },
+    "validation": {
+      "normal": 38,
+      "suspicious": 44,
+      "pathological": 12
+    },
+    "test": {
+      "normal": 38,
+      "suspicious": 43,
+      "pathological": 13
+    }
+  },
+  "alignment": "Step2 = [Pos. II.st. - 7200, Pos. II.st.); if position=-1, use [record_end-7200, record_end). Positions interpreted as zero-based offsets.",
+  "exclusions_warning": "Vote-tie and quality exclusions change the target population; not full-cohort clinical performance.",
+  "split_warning": "Record-level only; independent maternal identities across records are not supplied."
+}

@@ -1,0 +1,353 @@
+{
+  "summary": {
+    "n": 466,
+    "errors": 83,
+    "false_positive": 43,
+    "false_negative": 40,
+    "persistent_errors": 71,
+    "new_errors": 12,
+    "corrected": 12,
+    "low_support_errors": 66,
+    "high_support_errors": 17,
+    "high_support_error_ids": [
+      1010,
+      1032,
+      1043,
+      1044,
+      1057,
+      1088,
+      1143,
+      1155,
+      1160,
+      1241,
+      1302,
+      1415,
+      1426,
+      1428,
+      1446,
+      2014,
+      2015
+    ],
+    "confident_errors": 16,
+    "near_threshold_errors": 25,
+    "errors_with_missing_features": 1,
+    "all_three_wrong": 47,
+    "tabicl_wrong_others_both_correct": 15,
+    "finetune_fixed": 2,
+    "finetune_broke": 2
+  },
+  "tables": {
+    "class": [
+      {
+        "group": "정상",
+        "n": 177,
+        "errors": 43,
+        "error_rate": 0.24293785310734464,
+        "normal_n": 177,
+        "review_n": 0
+      },
+      {
+        "group": "의심+병적",
+        "n": 289,
+        "errors": 40,
+        "error_rate": 0.1384083044982699,
+        "normal_n": 0,
+        "review_n": 289
+      }
+    ],
+    "original_class": [
+      {
+        "group": "기존 정상",
+        "n": 188,
+        "errors": 43,
+        "error_rate": 0.22872340425531915,
+        "normal_n": 177,
+        "review_n": 11
+      },
+      {
+        "group": "기존 의심",
+        "n": 216,
+        "errors": 34,
+        "error_rate": 0.1574074074074074,
+        "normal_n": 0,
+        "review_n": 216
+      },
+      {
+        "group": "기존 병적",
+        "n": 62,
+        "errors": 6,
+        "error_rate": 0.0967741935483871,
+        "normal_n": 0,
+        "review_n": 62
+      }
+    ],
+    "support": [
+      {
+        "group": "지지 < 2/3",
+        "n": 77,
+        "errors": 25,
+        "error_rate": 0.3246753246753247,
+        "normal_n": 43,
+        "review_n": 34
+      },
+      {
+        "group": "2/3 ≤ 지지 < 80%",
+        "n": 174,
+        "errors": 41,
+        "error_rate": 0.23563218390804597,
+        "normal_n": 74,
+        "review_n": 100
+      },
+      {
+        "group": "지지 ≥ 80%",
+        "n": 215,
+        "errors": 17,
+        "error_rate": 0.07906976744186046,
+        "normal_n": 60,
+        "review_n": 155
+      }
+    ],
+    "quality": [
+      {
+        "group": "FHR 유효 < 80%",
+        "n": 143,
+        "errors": 29,
+        "error_rate": 0.20279720279720279,
+        "normal_n": 64,
+        "review_n": 79
+      },
+      {
+        "group": "80% ≤ FHR 유효 < 90%",
+        "n": 90,
+        "errors": 25,
+        "error_rate": 0.2777777777777778,
+        "normal_n": 31,
+        "review_n": 59
+      },
+      {
+        "group": "FHR 유효 ≥ 90%",
+        "n": 233,
+        "errors": 29,
+        "error_rate": 0.12446351931330472,
+        "normal_n": 82,
+        "review_n": 151
+      }
+    ],
+    "class_support": [
+      {
+        "group": "정상 / 지지 <80%",
+        "n": 117,
+        "errors": 39,
+        "error_rate": 0.3333333333333333,
+        "normal_n": 117,
+        "review_n": 0
+      },
+      {
+        "group": "정상 / 지지 ≥80%",
+        "n": 60,
+        "errors": 4,
+        "error_rate": 0.06666666666666667,
+        "normal_n": 60,
+        "review_n": 0
+      },
+      {
+        "group": "의심+병적 / 지지 <80%",
+        "n": 134,
+        "errors": 27,
+        "error_rate": 0.20149253731343283,
+        "normal_n": 0,
+        "review_n": 134
+      },
+      {
+        "group": "의심+병적 / 지지 ≥80%",
+        "n": 155,
+        "errors": 13,
+        "error_rate": 0.08387096774193549,
+        "normal_n": 0,
+        "review_n": 155
+      }
+    ],
+    "class_quality": [
+      {
+        "group": "정상 / FHR 유효 <80%",
+        "n": 64,
+        "errors": 15,
+        "error_rate": 0.234375,
+        "normal_n": 64,
+        "review_n": 0
+      },
+      {
+        "group": "정상 / FHR 유효 ≥80%",
+        "n": 113,
+        "errors": 28,
+        "error_rate": 0.24778761061946902,
+        "normal_n": 113,
+        "review_n": 0
+      },
+      {
+        "group": "의심+병적 / FHR 유효 <80%",
+        "n": 79,
+        "errors": 14,
+        "error_rate": 0.17721518987341772,
+        "normal_n": 0,
+        "review_n": 79
+      },
+      {
+        "group": "의심+병적 / FHR 유효 ≥80%",
+        "n": 210,
+        "errors": 26,
+        "error_rate": 0.12380952380952381,
+        "normal_n": 0,
+        "review_n": 210
+      }
+    ],
+    "support_quality": [
+      {
+        "group": "지지 <80% / FHR 유효 <90%",
+        "n": 131,
+        "errors": 43,
+        "error_rate": 0.3282442748091603,
+        "normal_n": 63,
+        "review_n": 68
+      },
+      {
+        "group": "지지 <80% / FHR 유효 ≥90%",
+        "n": 120,
+        "errors": 23,
+        "error_rate": 0.19166666666666668,
+        "normal_n": 54,
+        "review_n": 66
+      },
+      {
+        "group": "지지 ≥80% / FHR 유효 <90%",
+        "n": 102,
+        "errors": 11,
+        "error_rate": 0.10784313725490197,
+        "normal_n": 32,
+        "review_n": 70
+      },
+      {
+        "group": "지지 ≥80% / FHR 유효 ≥90%",
+        "n": 113,
+        "errors": 6,
+        "error_rate": 0.05309734513274336,
+        "normal_n": 28,
+        "review_n": 85
+      }
+    ],
+    "gap": [
+      {
+        "group": "최장 FHR 결측 <60초",
+        "n": 318,
+        "errors": 47,
+        "error_rate": 0.14779874213836477,
+        "normal_n": 116,
+        "review_n": 202
+      },
+      {
+        "group": "60~180초",
+        "n": 38,
+        "errors": 8,
+        "error_rate": 0.21052631578947367,
+        "normal_n": 16,
+        "review_n": 22
+      },
+      {
+        "group": "180초 이상",
+        "n": 110,
+        "errors": 28,
+        "error_rate": 0.2545454545454545,
+        "normal_n": 45,
+        "review_n": 65
+      }
+    ],
+    "threshold": [
+      {
+        "group": "0.4~0.6 경계 점수",
+        "n": 61,
+        "errors": 25,
+        "error_rate": 0.4098360655737705,
+        "normal_n": 33,
+        "review_n": 28
+      },
+      {
+        "group": "경계 밖",
+        "n": 405,
+        "errors": 58,
+        "error_rate": 0.14320987654320988,
+        "normal_n": 144,
+        "review_n": 261
+      }
+    ],
+    "fold": [
+      {
+        "group": "분할 1",
+        "n": 93,
+        "errors": 15,
+        "error_rate": 0.16129032258064516,
+        "normal_n": 35,
+        "review_n": 58
+      },
+      {
+        "group": "분할 2",
+        "n": 94,
+        "errors": 12,
+        "error_rate": 0.1276595744680851,
+        "normal_n": 36,
+        "review_n": 58
+      },
+      {
+        "group": "분할 3",
+        "n": 94,
+        "errors": 21,
+        "error_rate": 0.22340425531914893,
+        "normal_n": 36,
+        "review_n": 58
+      },
+      {
+        "group": "분할 4",
+        "n": 92,
+        "errors": 16,
+        "error_rate": 0.17391304347826086,
+        "normal_n": 33,
+        "review_n": 59
+      },
+      {
+        "group": "분할 5",
+        "n": 93,
+        "errors": 19,
+        "error_rate": 0.20430107526881722,
+        "normal_n": 37,
+        "review_n": 56
+      }
+    ],
+    "label_change": [
+      {
+        "group": "정답 변경 11건",
+        "n": 11,
+        "errors": 0,
+        "error_rate": 0.0,
+        "normal_n": 0,
+        "review_n": 11
+      },
+      {
+        "group": "정답 유지",
+        "n": 455,
+        "errors": 83,
+        "error_rate": 0.1824175824175824,
+        "normal_n": 177,
+        "review_n": 278
+      }
+    ]
+  },
+  "source_hashes": {
+    "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_binary_majority_20261021\\paired_predictions.csv": "7204846cc7caaec5a8ad94ff0702c83bd3c4cc6bbb681ec3ed538311f9001d69",
+    "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_binary_majority_20261021\\label_changes_all468.csv": "d00715a73ec567e218f0c37038315735a471db3e283e714bd9551d65e4f778f6",
+    "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_binary_majority_20261021\\derived_labels_and_features.npz": "69e846e5cf7cc5341df22148ca029387ab25ccf103428296adc629da8f189f11",
+    "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\runs\\tabiclv2_binary_majority_20261021\\pretrained_oof_predictions.csv": "0d68ae4b91db521eeab1a4aacf76c43b203ba8d6077642f96544eed2957ecd92",
+    "C:\\Users\\user\\Documents\\ChatGPT\\임산부 AI\\ctg_ml\\artifacts\\step2_plurality\\dataset.npz": "4a5a7fbe056d26618eff833412935c3735068fd1b9427e5e7c4debb1e49011be"
+  },
+  "exploratory": true,
+  "no_training": true,
+  "no_exclusions": true
+}
