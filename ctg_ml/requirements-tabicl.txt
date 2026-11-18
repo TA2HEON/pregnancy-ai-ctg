@@ -1,0 +1,2 @@
+# Existing project environment plus the tested foundation-model package.
+tabicl==2.2.0

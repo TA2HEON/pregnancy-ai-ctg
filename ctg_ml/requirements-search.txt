@@ -1,0 +1,4 @@
+# Optional additions used by the local expanded search and report.
+# Install inside the project .venv-ctg, after requirements.txt.
+catboost==1.2.10
+matplotlib==3.11.2

@@ -1,0 +1,158 @@
+{
+  "source_url": "https://people.ciirc.cvut.cz/~spilkjir/files/ExpertAnnCTU-UHB-CTG_20150203.csv",
+  "sha256": "6a2890186d63d4c6d44aa0f872f9854c4d574c754ea877d01fdd70f2e58604fc",
+  "raw_rows": 5706,
+  "records": 552,
+  "unique_record_expert_pairs": 4920,
+  "pairs_with_repeats": 715,
+  "extra_repeat_rows": 786,
+  "results": {
+    "first": {
+      "1": {
+        "plurality": {
+          "1": 272,
+          "2": 213,
+          "tie": 32,
+          "3": 35
+        },
+        "strict_majority": {
+          "1": 260,
+          "2": 194,
+          "no_majority": 65,
+          "3": 33
+        },
+        "valid_voters_distribution": {
+          "2": 2,
+          "3": 1,
+          "6": 11,
+          "7": 17,
+          "8": 34,
+          "9": 487
+        }
+      },
+      "2": {
+        "plurality": {
+          "tie": 52,
+          "2": 231,
+          "3": 71,
+          "1": 198
+        },
+        "strict_majority": {
+          "no_majority": 108,
+          "2": 191,
+          "3": 68,
+          "1": 185
+        },
+        "valid_voters_distribution": {
+          "4": 1,
+          "5": 3,
+          "6": 10,
+          "7": 27,
+          "8": 52,
+          "9": 459
+        }
+      },
+      "3": {
+        "plurality": {
+          "2": 147,
+          "3": 62,
+          "no_valid_vote": 198,
+          "1": 111,
+          "tie": 34
+        },
+        "strict_majority": {
+          "2": 111,
+          "3": 53,
+          "no_majority": 96,
+          "no_valid_vote": 198,
+          "1": 94
+        },
+        "valid_voters_distribution": {
+          "0": 198,
+          "2": 2,
+          "3": 3,
+          "4": 6,
+          "5": 4,
+          "6": 17,
+          "7": 35,
+          "8": 72,
+          "9": 215
+        }
+      }
+    },
+    "last": {
+      "1": {
+        "plurality": {
+          "1": 271,
+          "2": 218,
+          "tie": 29,
+          "3": 34
+        },
+        "strict_majority": {
+          "1": 259,
+          "2": 201,
+          "no_majority": 60,
+          "3": 32
+        },
+        "valid_voters_distribution": {
+          "2": 2,
+          "3": 1,
+          "6": 10,
+          "7": 18,
+          "8": 32,
+          "9": 489
+        }
+      },
+      "2": {
+        "plurality": {
+          "tie": 54,
+          "2": 241,
+          "3": 61,
+          "1": 196
+        },
+        "strict_majority": {
+          "no_majority": 111,
+          "2": 202,
+          "3": 57,
+          "1": 182
+        },
+        "valid_voters_distribution": {
+          "4": 1,
+          "5": 3,
+          "6": 9,
+          "7": 29,
+          "8": 50,
+          "9": 460
+        }
+      },
+      "3": {
+        "plurality": {
+          "2": 143,
+          "3": 62,
+          "no_valid_vote": 197,
+          "1": 113,
+          "tie": 37
+        },
+        "strict_majority": {
+          "2": 113,
+          "3": 51,
+          "no_majority": 99,
+          "no_valid_vote": 197,
+          "1": 92
+        },
+        "valid_voters_distribution": {
+          "0": 197,
+          "1": 1,
+          "2": 2,
+          "3": 2,
+          "4": 6,
+          "5": 5,
+          "6": 18,
+          "7": 35,
+          "8": 76,
+          "9": 210
+        }
+      }
+    }
+  }
+}
