@@ -1,0 +1,38 @@
+.venv-ctg/
+__pycache__/
+*.pyc
+ctg_examples/dependencies/
+ctg_examples/mplconfig/
+ctg_ml/artifacts/
+ctg_ml/runs/
+ctg_ml/*.local.json
+
+# Local credentials and runtime files
+.env
+.env.*
+!.env.example
+*.log
+*.err
+~$*
+.DS_Store
+Thumbs.db
+.pytest_cache/
+
+# Large generated datasets and model exports (keep locally)
+*.zip
+*.npz
+*.pt
+*.pth
+*.onnx
+ctg_ml/reports/ctu_all_traces_20261104/data/
+ctg_ml/reports/ctu_all_traces_20261104/images/
+
+# Presentation scratch assets; retain authoring scripts
+/.review/
+/.ctg-*/*
+!/.ctg-*/*.mjs
+!/.ctg-*/*.py
+!/.ctg-*/*.ps1
+**/build/*.pptx
+**/build_visual/*.pptx
+*.ndjson
