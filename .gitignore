@@ -36,3 +36,6 @@ ctg_ml/reports/ctu_all_traces_20261104/images/
 **/build/*.pptx
 **/build_visual/*.pptx
 *.ndjson
+
+# Machine-specific backup inventory; actual backups live outside this repository
+/backup-inventory.local.json
